@@ -25,3 +25,7 @@ At the end of the course, this removes what it made in Docker:
 docker rm -f api-db
 docker volume rm api-data
 ```
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
